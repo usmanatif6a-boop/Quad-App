@@ -1,0 +1,6 @@
+{
+  "appId": "app.relay.chat",
+  "appName": "Qurbo",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
